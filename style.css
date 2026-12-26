@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,bodY{
+    height: 100%;
+    width: 100%;
+}
+
+/* #box{
+    height: 20vh;
+    width: 40vw;
+    background-color: crimson;
+} */
+
+/* #parent{
+    height: 40px;
+    width: 60px;
+    background-color: black;
+}
+
+#child{
+    height: 50%;
+    width: 50%;
+    background-color: chartreuse;
+}
+
+#base{
+    height: 300px;
+    width: 500px;
+    background-color: aqua;
+    font-size: 40px;
+}
+
+h1{
+    font-size: 2em;
+}
+h4{
+    font-size: 1.5em;
+    margin-top: 2lh;
+}
+p{
+    font-size: 2rem;
+    width: 20ch;
+} */
+
+/* #parent{
+    height: 100%;
+    width: 100%;
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    
+}
+
+#child1{
+    height: 200px;
+    width: 200px;
+    background-color: chocolate;
+    border: 2px solid black;
+}
+#child2{
+    height: 200px;
+    width: 200px;
+    background-color: crimson;
+    border: 2px solid black;
+}
+#child3{
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+    border: 2px solid black;
+} */
+
+/* nav{
+    background-color: aqua;
+    height: 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+} */
+
+#parent{
+    height: 100%;
+    width: 100%;
+    background-color: crimson;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+}
+
+#child1{
+    background-color: aqua;
+    border: 2px solid white;
+}
+
+#child2{
+    background-color: yellow;
+    border: 2px solid white;
+}
+
+#child3{
+    background-color: green;
+    border: 2px solid white;
+}
+
+#child4{
+    background-color: orangered;
+    border: 2px solid white;
+}
